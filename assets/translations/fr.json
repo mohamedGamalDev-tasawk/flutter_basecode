@@ -1,0 +1,14 @@
+
+{
+  "retry": "Réessayer",
+  "cancel": "Annuler",
+  "save": "Sauvegarder",
+  "loading": "Chargement...",
+  "no_internet": "Pas de connexion internet",
+  "login": "Connexion",
+  "email": "E-mail",
+  "password": "Mot de passe",
+  "forgot_password": "Mot de passe oublié?",
+  "required_field": "Ce champ est requis",
+  "invalid_email": "Adresse e-mail invalide"
+}

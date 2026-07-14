@@ -1,0 +1,14 @@
+
+{
+  "retry": "Retry",
+  "cancel": "Cancel",
+  "save": "Save",
+  "loading": "Loading...",
+  "no_internet": "No internet connection",
+  "login": "Login",
+  "email": "Email",
+  "password": "Password",
+  "forgot_password": "Forgot Password?",
+  "required_field": "This field is required",
+  "invalid_email": "Invalid email address"
+}
